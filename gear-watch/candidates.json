@@ -1,6 +1,57 @@
 {
-  "candidates": [],
-  "lastRunAt": "2026-11-30T00:21:11+09:00",
-  "updatedAt": "2026-11-30T00:21:11+09:00",
+  "candidates": [
+    {
+      "expectedProfit": 30400,
+      "expectedSale": 51000,
+      "foundAt": "2026-11-30T05:22:47+09:00",
+      "model": "BC STREAM S 155cm",
+      "note": "年式不明、ソールに傷あり・滑走に問題なしと記載、致命的損傷の記載なし。ソールカバー付",
+      "price": 13000,
+      "title": "BC Stream S 155cm",
+      "url": "https://jp.mercari.com/item/m68357636616"
+    },
+    {
+      "expectedProfit": 26700,
+      "expectedSale": 58000,
+      "foundAt": "2026-11-30T05:22:47+09:00",
+      "model": "OGASAKA CT 158cm 16-17",
+      "note": "16-17モデル、エッジの大きな破損なし・大きなサビなし、小傷のみと記載",
+      "price": 23000,
+      "title": "オガサカ OGASAKA CT 158cm 16-17",
+      "url": "https://jp.mercari.com/item/m11197835107"
+    },
+    {
+      "expectedProfit": 25000,
+      "expectedSale": 55000,
+      "foundAt": "2026-11-30T05:22:47+09:00",
+      "model": "CAPITA Navigator",
+      "note": "年式不明（出品者が失念と記載）、目立った傷や汚れなし・細かい擦り傷のみ",
+      "price": 22000,
+      "title": "CAPITA MFG NAVIGATOR スノーボード",
+      "url": "https://jp.mercari.com/item/m45340650440"
+    },
+    {
+      "expectedProfit": 21500,
+      "expectedSale": 60000,
+      "foundAt": "2026-11-30T05:22:47+09:00",
+      "model": "Croooja WORM 137cm 23-24",
+      "note": "23-24モデル、写真通りの傷や汚れあり・滑走に問題なしと記載",
+      "price": 30000,
+      "title": "23-24 crooja wormワーム スノーボード 137cm",
+      "url": "https://jp.mercari.com/item/m83213314181"
+    },
+    {
+      "expectedProfit": 20000,
+      "expectedSale": 65000,
+      "foundAt": "2026-11-30T05:22:47+09:00",
+      "model": "OGASAKA FC 160cm 17-18",
+      "note": "17-18モデル、古い板で所々に傷あり・まだ使用可と記載、致命的損傷の記載なし。ソールカバー付",
+      "price": 36000,
+      "title": "オガサカFC160",
+      "url": "https://jp.mercari.com/item/m58963807010"
+    }
+  ],
+  "lastRunAt": "2026-11-30T05:22:47+09:00",
+  "updatedAt": "2026-11-30T05:22:47+09:00",
   "v": 1
 }

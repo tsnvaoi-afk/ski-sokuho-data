@@ -1,6 +1,46 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-02T00:22:08+09:00",
+      "model": "BC STREAM S 150cm",
+      "title": "BC STREAM ビーシーストリーム S 150cm 国産ハイエンド",
+      "price": 24000,
+      "expectedSale": 44500,
+      "expectedProfit": 13550,
+      "url": "https://jp.mercari.com/item/m98212586113",
+      "note": "年式不明（全年式レンジ38,000〜64,000円の下限と中心51,000円の中間44,500円で見積もり）、やや傷や汚れあり・使用に伴う傷はあるが致命的なダメージはないと記載"
+    },
+    {
+      "foundAt": "2026-12-02T00:22:08+09:00",
+      "model": "SALOMON Huck Knife 152cm",
+      "title": "SALOMON HUCK KNIFE サロモン ハックナイフ 152cm",
+      "price": 16000,
+      "expectedSale": 28900,
+      "expectedProfit": 7510,
+      "url": "https://jp.mercari.com/item/m24713641118",
+      "note": "年式不明（全年式中心34,000円×0.85＝28,900円で厳しめ見積もり）、やや傷や汚れあり・トップコートのクラックはところどころあるが一般使用の範囲で致命的ダメージなしと記載"
+    },
+    {
+      "foundAt": "2026-12-02T00:22:08+09:00",
+      "model": "OGASAKA CT 158cm 19-20",
+      "title": "OGASAKA オガサカ CT 158cm 19-20モデル スノーボード",
+      "price": 39400,
+      "expectedSale": 54450,
+      "expectedProfit": 7105,
+      "url": "https://jp.mercari.com/item/m49306548255",
+      "note": "19-20モデル（19-20以降レンジ40,000〜81,000円の中央60,500円×0.9＝54,450円で見積もり）、目立った傷や汚れなし・擦り傷・小傷あり、ソールに滑走に影響する大きなキズなし"
+    },
+    {
+      "foundAt": "2026-12-02T00:22:08+09:00",
+      "model": "YONEX SMOOTH 156cm",
+      "title": "YONEX SMOOTH スノーボード 板",
+      "price": 15000,
+      "expectedSale": 25000,
+      "expectedProfit": 5000,
+      "url": "https://jp.mercari.com/item/m48337993970",
+      "note": "年式不明（全年式レンジ20,000〜58,000円の下限と中心30,000円の中間25,000円で見積もり）、傷や汚れあり・前シーズンまで普通に使用し滑走に問題なしと記載、ソールカバー付き"
+    },
+    {
       "foundAt": "2026-12-01T12:19:07+09:00",
       "model": "FNTC SOT 153cm 18-19",
       "title": "18-19 FNTC SOT 153",
@@ -121,7 +161,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-01T12:19:07+09:00",
-  "updatedAt": "2026-12-01T12:19:07+09:00",
+  "lastRunAt": "2026-12-02T00:22:08+09:00",
+  "updatedAt": "2026-12-02T00:22:08+09:00",
   "v": 1
 }

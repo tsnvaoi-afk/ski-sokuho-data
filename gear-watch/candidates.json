@@ -1,6 +1,16 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-01T12:19:07+09:00",
+      "model": "FNTC SOT 153cm 18-19",
+      "title": "18-19 FNTC SOT 153",
+      "price": 14500,
+      "expectedSale": 29750,
+      "expectedProfit": 9775,
+      "url": "https://jp.mercari.com/item/m67572916358",
+      "note": "18-19モデル（年式帯内訳なしのため中心35,000円×0.85＝29,750円で見積もり）、傷や汚れあり・テールにガリ傷・ソールに浅い傷・バイン跡あり、張り・反発あり・滑走に問題なしと記載"
+    },
+    {
       "foundAt": "2026-12-01T00:12:10+09:00",
       "model": "BC STREAM S 158cm",
       "title": "BC STREAM S 158cm",
@@ -111,7 +121,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-01T00:12:10+09:00",
-  "updatedAt": "2026-12-01T00:12:10+09:00",
+  "lastRunAt": "2026-12-01T12:19:07+09:00",
+  "updatedAt": "2026-12-01T12:19:07+09:00",
   "v": 1
 }

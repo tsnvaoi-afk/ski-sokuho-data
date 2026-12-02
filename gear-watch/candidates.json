@@ -1,6 +1,26 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-03T00:20:00+09:00",
+      "model": "BC STREAM S 155cm",
+      "title": "BC STREAM S 155cm",
+      "price": 15000,
+      "expectedSale": 44500,
+      "expectedProfit": 22550,
+      "url": "https://jp.mercari.com/item/m10090615018",
+      "note": "年式不明（全年式レンジ38,000〜64,000円の下限と中心51,000円の中間44,500円で見積もり）、やや傷や汚れあり・使用に伴う傷やチップ・使用感あり、致命的なダメージはなしと記載。出品者は評価9,609件の大量出品者のため購入前にショップ性・状態確認を推奨"
+    },
+    {
+      "foundAt": "2026-12-03T00:20:00+09:00",
+      "model": "OGASAKA FC 154cm",
+      "title": "オガサカ FC スノーボード 154",
+      "price": 25000,
+      "expectedSale": 51500,
+      "expectedProfit": 18850,
+      "url": "https://jp.mercari.com/item/m67134755560",
+      "note": "年式不明・FC-F表記（全年式レンジ38,000〜99,000円の下限と中心65,000円の中間51,500円で見積もり）、傷や汚れあり・使用によるキズや汚れがあるがまだ使える状態と記載"
+    },
+    {
       "foundAt": "2026-12-02T12:12:00+09:00",
       "model": "GRAY Desperado",
       "title": "GRAY DESPERADO スノーボード",
@@ -181,7 +201,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-02T12:12:00+09:00",
-  "updatedAt": "2026-12-02T12:12:00+09:00",
+  "lastRunAt": "2026-12-03T00:20:00+09:00",
+  "updatedAt": "2026-12-03T00:20:00+09:00",
   "v": 1
 }

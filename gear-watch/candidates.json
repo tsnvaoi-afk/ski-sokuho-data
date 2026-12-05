@@ -1,6 +1,36 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-06T00:44:06+09:00",
+      "model": "BC STREAM DR 162cm",
+      "title": "BC Stream DR 162 Snowboards スノーボード",
+      "price": 48000,
+      "expectedSale": 64000,
+      "expectedProfit": 7100,
+      "url": "https://jp.mercari.com/item/m15738470088",
+      "note": "年式不明（全年式レンジ55,000〜80,000円の下限と中心73,000円の中間64,000円で見積もり）。目立った傷や汚れなしと記載"
+    },
+    {
+      "foundAt": "2026-12-06T00:44:06+09:00",
+      "model": "OGASAKA CT 156cm 11-12",
+      "title": "OGASAKA CT 11-12 156cm",
+      "price": 15000,
+      "expectedSale": 26010,
+      "expectedProfit": 5909,
+      "url": "https://jp.mercari.com/item/m72211085606",
+      "note": "11-12モデル（17-18以前レンジ18,000〜50,000円の中央34,000円×0.9×0.85=26,010円、2017年以前補正込み）。傷や汚れあり、年間5〜10日使用・フリーランのみ"
+    },
+    {
+      "foundAt": "2026-12-06T00:44:06+09:00",
+      "model": "CAPiTA Navigator 155cm",
+      "title": "美品✨️CAPiTA NAVIGATOR 155cm スノーボード ケース付",
+      "price": 32800,
+      "expectedSale": 45000,
+      "expectedProfit": 5200,
+      "url": "https://jp.mercari.com/item/m21608644287",
+      "note": "年式不明（全年式レンジ35,000〜67,000円の下限と中心55,000円の中間45,000円で見積もり）。目立った傷や汚れなし、ケース付き"
+    },
+    {
       "foundAt": "2026-12-05T12:27:16+09:00",
       "model": "BC STREAM DR 162cm 20-21",
       "title": "BC STREAM RIDER'S SPEC DR 62WDR",
@@ -221,7 +251,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-05T12:27:16+09:00",
-  "updatedAt": "2026-12-05T12:27:16+09:00",
+  "lastRunAt": "2026-12-06T00:44:06+09:00",
+  "updatedAt": "2026-12-06T00:44:06+09:00",
   "v": 1
 }

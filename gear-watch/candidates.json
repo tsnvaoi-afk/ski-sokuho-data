@@ -1,6 +1,26 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-07T00:24:53+09:00",
+      "model": "SPREAD LTB-LTD 148cm 21-22",
+      "title": "spread LTB-LTD 21-22モデル 148cm",
+      "price": 25000,
+      "expectedSale": 48450,
+      "expectedProfit": 16105,
+      "url": "https://jp.mercari.com/item/m66485707885",
+      "note": "21-22モデル・148cm。LTB系全年式中心57,000円×0.85=48,450円で見積もり。左足後方とノーズにトップシートの割れあり（エッジ亀裂なし・コア部には達していないと記載、写真確認必須）。張り・反発力は残っているとの記載"
+    },
+    {
+      "foundAt": "2026-12-07T00:24:53+09:00",
+      "model": "SPREAD LTB-LTD 153cm 23-24",
+      "title": "SPREAD SNOWBOARDS LTB-LTD 153cm 23-24 ㉒",
+      "price": 35000,
+      "expectedSale": 48450,
+      "expectedProfit": 6105,
+      "url": "https://jp.mercari.com/item/m49293109522",
+      "note": "23-24モデル・153cm。LTB系全年式中心57,000円×0.85=48,450円で見積もり。ややキズはあるが大きなダメージはなく比較的キレイと記載、致命的損傷の記載なし"
+    },
+    {
       "foundAt": "2026-12-06T00:44:06+09:00",
       "model": "BC STREAM DR 162cm",
       "title": "BC Stream DR 162 Snowboards スノーボード",
@@ -251,7 +271,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-06T12:09:00+09:00",
-  "updatedAt": "2026-12-06T12:09:00+09:00",
+  "lastRunAt": "2026-12-07T00:24:53+09:00",
+  "updatedAt": "2026-12-07T00:24:53+09:00",
   "v": 1
 }

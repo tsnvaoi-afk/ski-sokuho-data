@@ -1,6 +1,26 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-08T12:10:02+09:00",
+      "model": "YONEX SMOOTH 152cm",
+      "title": "YONEX SMOOTH 152cm スノーボード 板 スムース キャンバー",
+      "price": 8000,
+      "expectedSale": 25000,
+      "expectedProfit": 12000,
+      "url": "https://jp.mercari.com/item/m45948939383",
+      "note": "年式不明（全年式レンジ下限20,000円と中心30,000円の中間25,000円で見積もり）。着払いのため仕入れ送料が別途かかる。1シーズンカービング練習で使用、ソールに致命的な傷は現状なしと記載"
+    },
+    {
+      "foundAt": "2026-12-08T12:10:02+09:00",
+      "model": "K2 AFTERBLACK 155cm-160cm未満",
+      "title": "K2 AFTERBLACK スノーボード",
+      "price": 6900,
+      "expectedSale": 16150,
+      "expectedProfit": 5135,
+      "url": "https://jp.mercari.com/item/m89573365053",
+      "note": "2022年に新品購入・155cm-160cm未満。年月帯の内訳がないため全年式中心19,000円×0.85=16,150円で見積もり。割れなし、ソールに傷あり・問題なく滑走可と記載"
+    },
+    {
       "foundAt": "2026-12-07T00:24:53+09:00",
       "model": "SPREAD LTB-LTD 148cm 21-22",
       "title": "spread LTB-LTD 21-22モデル 148cm",
@@ -271,7 +291,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-08T00:12:00+09:00",
-  "updatedAt": "2026-12-08T00:12:00+09:00",
+  "lastRunAt": "2026-12-08T12:10:02+09:00",
+  "updatedAt": "2026-12-08T12:10:02+09:00",
   "v": 1
 }

@@ -1,6 +1,16 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-09T12:11:42+09:00",
+      "model": "CAPiTA Paradise 145cm 20-21",
+      "title": "CAPiTA Paradise 45 20-21 145cm スノーボード ㉘",
+      "price": 20000,
+      "expectedSale": 33150,
+      "expectedProfit": 7335,
+      "url": "https://jp.mercari.com/item/m83855789760",
+      "note": "20-21モデル・145cm。全年式中心39,000円×0.85=33,150円で見積もり。キズ等あり（写真で確認要）と記載、致命的損傷の具体的記載なし、送料込み。出品者の評価件数が4,448件と多め"
+    },
+    {
       "foundAt": "2026-12-09T00:07:03+09:00",
       "model": "SPREAD BX 150cm 23-24",
       "title": "SPREAD BX 150 23-24モデル",
@@ -301,7 +311,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-09T00:07:03+09:00",
-  "updatedAt": "2026-12-09T00:07:03+09:00",
+  "lastRunAt": "2026-12-09T12:11:42+09:00",
+  "updatedAt": "2026-12-09T12:11:42+09:00",
   "v": 1
 }

@@ -1,6 +1,36 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-10T12:16:23+09:00",
+      "model": "OGASAKA CT-Limited 150cm 20-21",
+      "title": "12/14迄限定値引 OGASAKA CT-Limited 150cm",
+      "price": 35000,
+      "expectedSale": 54450,
+      "expectedProfit": 11505,
+      "url": "https://jp.mercari.com/item/m29430920892",
+      "note": "20-21モデル・150cm。CT系19-20以降レンジ40,000〜81,000円の中央60,500円×0.9=54,450円で見積もり（成約裏付けなし）。滑走面に大きな傷はない一方、トップシート／サイド付近の欠けや石を踏んだことによるエッジ付近の傷の記載あり。芯材露出・大きなクラック・ソール膨らみとは明記なし、写真精査必須。送料込み"
+    },
+    {
+      "foundAt": "2026-12-10T12:16:23+09:00",
+      "model": "SPREAD LTB LTD 156cm 20-21",
+      "title": "SPREAD LTB LTD156cm",
+      "price": 29800,
+      "expectedSale": 48450,
+      "expectedProfit": 11305,
+      "url": "https://jp.mercari.com/item/m26843643778",
+      "note": "20-21モデル・156cm。BX/BX-F/LTB系全年式中心57,000円×0.85=48,450円で見積もり（成約裏付けなし）。傷や汚れあり、写真が全てという出品のため写真精査必須。致命的損傷の記載は確認できず。送料込み"
+    },
+    {
+      "foundAt": "2026-12-10T12:16:23+09:00",
+      "model": "OGASAKA FC FULL CARVE 154cm",
+      "title": "OGASAKA FC FULL CARVE 154 スノーボード",
+      "price": 37999,
+      "expectedSale": 51500,
+      "expectedProfit": 5851,
+      "url": "https://jp.mercari.com/item/m50118971332",
+      "note": "年式不明・154cm。全年式レンジ下限38,000円と中心65,000円の中間51,500円で見積もり（成約裏付けなし）。フチの欠け等の使用感の記載あり、芯材露出・クラック・ソール膨らみ等の致命的損傷とは断定できず、写真精査必須。年式不明のため確度低め。送料込み"
+    },
+    {
       "foundAt": "2026-12-09T12:11:42+09:00",
       "model": "CAPiTA Paradise 145cm 20-21",
       "title": "CAPiTA Paradise 45 20-21 145cm スノーボード ㉘",
@@ -311,7 +341,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-10T00:19:44+09:00",
-  "updatedAt": "2026-12-10T00:19:44+09:00",
+  "lastRunAt": "2026-12-10T12:16:23+09:00",
+  "updatedAt": "2026-12-10T12:16:23+09:00",
   "v": 1
 }

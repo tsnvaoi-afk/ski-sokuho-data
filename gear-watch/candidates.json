@@ -1,6 +1,16 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-11T12:11:11+09:00",
+      "model": "OGASAKA CT 161cm 20-21",
+      "title": "OGASAKA CT 161cm スノーボード",
+      "price": 37000,
+      "expectedSale": 54450,
+      "expectedProfit": 9505,
+      "url": "https://jp.mercari.com/item/m47164095131",
+      "note": "コメントで2020-21趣旨の回答あり・161cm。CT系19-20以降レンジ40,000〜81,000円の中央60,500円×0.9=54,450円で見積もり（成約裏付けなし）。年5〜10回・約5年使用、滑走に支障のある傷はない趣旨、やや傷や汚れあり。送料込み"
+    },
+    {
       "foundAt": "2026-12-10T12:16:23+09:00",
       "model": "OGASAKA CT-Limited 150cm 20-21",
       "title": "12/14迄限定値引 OGASAKA CT-Limited 150cm",
@@ -341,7 +351,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-11T00:16:21+09:00",
-  "updatedAt": "2026-12-11T00:16:21+09:00",
+  "lastRunAt": "2026-12-11T12:11:11+09:00",
+  "updatedAt": "2026-12-11T12:11:11+09:00",
   "v": 1
 }

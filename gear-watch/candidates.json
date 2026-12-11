@@ -1,6 +1,26 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-12T00:18:52+09:00",
+      "model": "OGASAKA CT-Limited（CT-L系）",
+      "title": "OGASAKA Comfort Turn Limited 154 スノーボード",
+      "price": 35000,
+      "expectedSale": 54450,
+      "expectedProfit": 11505,
+      "url": "https://jp.mercari.com/item/m81401888971",
+      "note": "説明では21-22年式、1シーズン使用、目立った傷や汚れなし、致命的損傷の記載なし。長さはタイトル154cmと説明内158cmが矛盾するため要確認。送料込み。想定売値＝CT系19-20以降レンジ40,000〜81,000円の中央60,500円×0.9"
+    },
+    {
+      "foundAt": "2026-12-12T00:18:52+09:00",
+      "model": "GENTEMSTICK XY 157 初代",
+      "title": "gentemstick XY 初代 ゲンテンスティック",
+      "price": 49800,
+      "expectedSale": 66300,
+      "expectedProfit": 7370,
+      "url": "https://jp.mercari.com/item/m76943014779",
+      "note": "初代・具体年式不明、やや傷や汚れあり、致命的損傷の具体的記載なし。送料込み。想定売値＝年式不明でレンジ下限74,000円と中心82,000円の中間78,000円×0.85（初代・年式不明の厳しめ補正）"
+    },
+    {
       "foundAt": "2026-12-11T12:11:11+09:00",
       "model": "OGASAKA CT 161cm 20-21",
       "title": "OGASAKA CT 161cm スノーボード",
@@ -351,7 +371,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-11T12:11:11+09:00",
-  "updatedAt": "2026-12-11T12:11:11+09:00",
+  "lastRunAt": "2026-12-12T00:18:52+09:00",
+  "updatedAt": "2026-12-12T00:18:52+09:00",
   "v": 1
 }

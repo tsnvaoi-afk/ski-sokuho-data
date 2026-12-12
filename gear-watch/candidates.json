@@ -1,6 +1,16 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-12T12:08:24+09:00",
+      "model": "OGASAKA FC limited 154cm",
+      "title": "Ogasaka FC limited 154cm 20-21 ソールカバー付き",
+      "price": 34800,
+      "expectedSale": 55250,
+      "expectedProfit": 12425,
+      "url": "https://jp.mercari.com/item/m89703043201",
+      "note": "タイトルに20-21、目立った傷や汚れなし。ただし説明にテールの目立つ傷（出品者は有効エッジの外で滑走に影響ないと思う旨）、それなりの使用感、ソールにスーパー無双施工の記載。クラック・芯材・膨らみ等の明記なし。写真精査必須。送料込み、板＋ソールカバー。想定売値＝FC全年式中心65,000円×0.85（年式帯内訳なし）"
+    },
+    {
       "foundAt": "2026-12-12T00:18:52+09:00",
       "model": "OGASAKA CT-Limited（CT-L系）",
       "title": "OGASAKA Comfort Turn Limited 154 スノーボード",
@@ -371,7 +381,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-12T00:18:52+09:00",
-  "updatedAt": "2026-12-12T00:18:52+09:00",
+  "lastRunAt": "2026-12-12T12:08:24+09:00",
+  "updatedAt": "2026-12-12T12:08:24+09:00",
   "v": 1
 }

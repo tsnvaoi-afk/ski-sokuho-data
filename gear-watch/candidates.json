@@ -1,6 +1,36 @@
 {
   "candidates": [
     {
+      "foundAt": "2026-12-14T00:12:12+09:00",
+      "model": "NOVEMBER DESIRE 150cm",
+      "title": "21-22 NOVEMBER DESIRE 150 スノーボード",
+      "price": 42000,
+      "expectedSale": 67575,
+      "expectedProfit": 16318,
+      "url": "https://jp.mercari.com/item/m96170821686",
+      "note": "タイトルに21-22、目立った傷や汚れなし。サブ機使用、バイン跡やソールの小キズ程度、エッジにサビなし旨、ソールは保護ワックス厚塗り。致命的損傷の具体的記載なし。送料込み、板単体。想定売値＝Desire中心79,500円×0.85（年式帯内訳なし。ただしカタログは成約1件のみで確度低め）"
+    },
+    {
+      "foundAt": "2026-12-14T00:12:12+09:00",
+      "model": "CAPiTA ULTRAFEAR 153cm JAPAN LIMITED",
+      "title": "CAPITA ULTRAFEAR 153 スノーボードJAPAN LIMITED",
+      "price": 25500,
+      "expectedSale": 42500,
+      "expectedProfit": 10250,
+      "url": "https://jp.mercari.com/item/m96144432964",
+      "note": "説明に21-22、目立った傷や汚れなし。使用10回程度、小傷・ビンディング跡あり、大きな傷やクラックなし旨、ホットワックス済み旨。致命的損傷の具体的記載なし。送料込み、板単体。想定売値＝Ultrafear中心50,000円×0.85（年式帯内訳なし。ただしカタログは成約1件のみで確度低め）"
+    },
+    {
+      "foundAt": "2026-12-14T00:12:12+09:00",
+      "model": "CAPiTA ULTRAFEAR 153cm",
+      "title": "CAPiTA ULTRAFEAR 153cm キャピタ ウルトラフィア",
+      "price": 30000,
+      "expectedSale": 42500,
+      "expectedProfit": 5750,
+      "url": "https://jp.mercari.com/item/m32099475914",
+      "note": "年式記載なし、やや傷や汚れあり。小傷・エッジの擦れ・ビンディング跡あり、ソールに深い傷1箇所の明記あり（大きなダメージや剥離はない旨）。写真精査必須。送料込み、板単体。想定売値＝Ultrafear中心50,000円×0.85（レンジ・年式帯内訳なし。カタログは成約1件のみ、年式不明のため確度低め）"
+    },
+    {
       "foundAt": "2026-12-13T12:06:36+09:00",
       "model": "BURTON CUSTOM X 156cm",
       "title": "BURTON CUSTOM X 156cm MISSION Mサイズ　バイン付き",
@@ -391,7 +421,7 @@
       "url": "https://jp.mercari.com/item/m58963807010"
     }
   ],
-  "lastRunAt": "2026-12-13T12:06:36+09:00",
-  "updatedAt": "2026-12-13T12:06:36+09:00",
+  "lastRunAt": "2026-12-14T00:12:12+09:00",
+  "updatedAt": "2026-12-14T00:12:12+09:00",
   "v": 1
 }
